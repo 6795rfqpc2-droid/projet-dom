@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>Calcul des Notes</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <h2>Calculateur de Notes</h2>
+
+  <form id="noteForm">
+    <input type="text" id="matiere" placeholder="Matière" required>
+    <input type="number" id="devoir" placeholder="Note Devoir /20" min="0" max="20" required>
+    <input type="number" id="examen" placeholder="Note Examen /20" min="0" max="20" required>
+    <button type="submit">Ajouter</button>
+  </form>
+
+  <table>
+    <thead>
+      <tr>
+        <th>Matière</th>
+        <th>Devoir</th>
+        <th>Examen</th>
+        <th>Finale</th>
+        <th>Appréciation</th>
+      </tr>
+    </thead>
+    <tbody id="resultatTable"></tbody>
+  </table>
+
+  <script src="scriptTest.js">
+   
+  </script>
+
+</body>
+</html>
+
